@@ -20,3 +20,6 @@ This tool processes agro-climatic metrics—**Nitrogen (N), Phosphorus (P), Pota
 1. Download the dataset CSV from [Kaggle]([https://kaggle.com](https://www.kaggle.com/datasets/bhagvendersingh/precision-agriculture-dataset?resource=download)).
 2. Open the notebook in **Google Colab** and run all cells after defining the path where the dataset is saved.
 3. Inspect the interactive dashboard inline or open the auto-downloaded `precision_agriculture_dashboard.html` file in your browser.
+
+<img width="505" height="320" alt="Screenshot 2026-12-28 182013" src="https://github.com/user-attachments/assets/a3af168d-c5ec-45f9-b085-4703e81ade33" />
+
